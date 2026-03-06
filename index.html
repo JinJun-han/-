@@ -1,339 +1,125 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>참빛힐링센터 후원 안내</title>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap');
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 시대, 지혜로운 청기의 혁신 도구로 사용하기</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #151b2f;
+      --text: #ebefff;
+      --muted: #b2bddf;
+      --accent: #7aa2ff;
+      --accent-2: #5ce1c6;
+    }
 
-        body {
-            font-family: 'Noto Sans KR', sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f7f6;
-            color: #333;
-            line-height: 1.8;
-        }
+    * { box-sizing: border-box; }
 
-       .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-        }
+    body {
+      margin: 0;
+      font-family: "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+      background: radial-gradient(circle at top right, #1a2450, var(--bg) 40%);
+      color: var(--text);
+      line-height: 1.7;
+    }
 
-        header {
-            background-color: #005a87;
-            color: white;
-            text-align: center;
-            padding: 40px 20px;
-            border-bottom-left-radius: 20px;
-            border-bottom-right-radius: 20px;
-        }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 56px 20px 72px;
+    }
 
-        header h1 {
-            margin: 0;
-            font-size: 2.2em;
-            font-weight: 700;
-        }
+    .hero {
+      background: linear-gradient(135deg, rgba(122, 162, 255, 0.18), rgba(92, 225, 198, 0.12));
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 40px 28px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
 
-        header p {
-            font-size: 1.2em;
-            opacity: 0.9;
-            margin-top: 10px;
-        }
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      line-height: 1.3;
+    }
 
-       .section {
-            background-color: white;
-            margin: 30px 0;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-        }
+    .hero p { color: var(--muted); margin: 0; }
 
-       .section h2 {
-            font-size: 1.8em;
-            color: #005a87;
-            text-align: center;
-            margin-bottom: 30px;
-            border-bottom: 2px solid #e0e0e0;
-            padding-bottom: 15px;
-        }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
 
-       .crisis-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 30px;
-        }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 18px;
+    }
 
-       .crisis-box {
-            background-color: #f9f9f9;
-            padding: 20px;
-            border-radius: 8px;
-            border-left: 5px solid #d9534f;
-        }
-        
-       .crisis-box.church {
-            border-left-color: #f0ad4e;
-        }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.08rem;
+      color: var(--accent-2);
+    }
 
-       .crisis-box h3 {
-            margin-top: 0;
-            font-size: 1.3em;
-        }
+    .card ul { margin: 0; padding-left: 18px; color: var(--muted); }
 
-        ul {
-            padding-left: 20px;
-            list-style-type: '✓ ';
-        }
-        
-        ul li {
-            margin-bottom: 10px;
-        }
+    .footer-note {
+      margin-top: 26px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      text-align: center;
+    }
 
-       .program-cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 20px;
-            text-align: center;
-        }
-
-       .card {
-            background-color: #f9f9f9;
-            padding: 25px;
-            border-radius: 8px;
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-       .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
-        }
-
-       .card.icon {
-            font-size: 3em;
-            display: block;
-            margin-bottom: 15px;
-        }
-
-       .card h4 {
-            font-size: 1.2em;
-            color: #005a87;
-            margin: 0 0 10px 0;
-        }
-
-       .impact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            gap: 20px;
-            text-align: center;
-        }
-        
-       .impact-item h4 {
-            font-size: 1.2em;
-            color: #333;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-bottom: 30px;
-        }
-
-        th, td {
-            border: 1px solid #ddd;
-            padding: 12px;
-            text-align: center;
-        }
-
-        th {
-            background-color: #eef7ff;
-            font-weight: 700;
-        }
-
-       .donation-info {
-            text-align: center;
-            background-color: #eef7ff;
-            padding: 30px;
-            border-radius: 8px;
-            border: 2px dashed #005a87;
-        }
-
-       .donation-info h3 {
-            margin-top: 0;
-            font-size: 1.5em;
-        }
-        
-       .donation-info h4 {
-            font-size: 1.3em;
-            margin-top: 25px;
-        }
-
-       .account-info {
-            font-size: 1.2em;
-            font-weight: 700;
-            color: #d9534f;
-            margin-top: 15px;
-            padding: 15px;
-            background-color: white;
-            border-radius: 5px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 30px;
-            background-color: #333;
-            color: #eee;
-            margin-top: 40px;
-        }
-        
-        footer p {
-            margin: 5px 0;
-            font-style: italic;
-        }
-
-        @media (max-width: 768px) {
-           .crisis-grid,.impact-grid {
-                grid-template-columns: 1fr;
-            }
-            header h1 {
-                font-size: 1.8em;
-            }
-           .section h2 {
-                font-size: 1.5em;
-            }
-        }
-    </style>
+    strong { color: var(--accent); }
+  </style>
 </head>
 <body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>AI 시대, 지혜로운 청기의 혁신 도구로 사용하기</h1>
+      <p>
+        AI는 대체 수단이 아니라 <strong>사고를 확장하는 파트너</strong>입니다.
+        핵심은 기술 자체가 아니라, 목적에 맞게 질문하고 검증하며 책임 있게 활용하는 태도입니다.
+      </p>
 
-    <header>
-        <h1>🌟 변화하는 한국, 희망의 새 길을 여는 참빛힐링센터</h1>
-        <p>당신의 마음이 만들어낼 기적을 기다립니다</p>
-    </header>
+      <div class="grid">
+        <article class="card">
+          <h2>1) 명확한 목표 설정</h2>
+          <ul>
+            <li>무엇을 해결할지 한 문장으로 정의하기</li>
+            <li>결과물 형식(보고서, 기획안, 코드)을 먼저 지정하기</li>
+            <li>시간·정확도·비용 기준을 사전에 정하기</li>
+          </ul>
+        </article>
 
-    <div class="container">
-        <div class="section">
-            <h2>💔 지금, 우리가 마주한 현실</h2>
-            <div class="crisis-grid">
-                <div class="crisis-box">
-                    <h3>대한민국이 변하고 있습니다.</h3>
-                    <ul>
-                        <li>출산율 0.72명, 세계 최저 수준</li>
-                        <li>2025년 초고령사회 진입 확정</li>
-                        <li>생산인구 급감으로 외국인 근로자 필수 시대</li>
-                    </ul>
-                </div>
-                <div class="crisis-box church">
-                    <h3>한국 교회도 위기입니다.</h3>
-                    <ul>
-                        <li>연간 20만 명씩 교인 감소</li>
-                        <li>2050년까지 270만 명 이탈 예상</li>
-                        <li>청년층 56% 급감, 교회 고령화 가속</li>
-                    </ul>
-                </div>
-            </div>
-            <p style="text-align: center; margin-top: 30px; font-weight: bold;">하지만 위기 속에 하나님이 열어주신 새로운 문이 있습니다.</p>
-        </div>
+        <article class="card">
+          <h2>2) 질문 설계 역량</h2>
+          <ul>
+            <li>배경, 제약, 대상 독자를 프롬프트에 포함하기</li>
+            <li>"초안 → 피드백 → 개선"의 반복 루프 만들기</li>
+            <li>대안 2~3개를 요청해 비교 후 선택하기</li>
+          </ul>
+        </article>
 
-        <div class="section">
-            <h2>✨ 하나님의 선물, 우리 곁에 온 이웃들</h2>
-            <p>과거 우리가 선교사를 보냈던 '땅끝'이 이제 '우리 문 앞'으로 왔습니다. 거제도 조선소에서 일하는 수많은 이주민 근로자들이 바로 그들입니다.</p>
-            <h4>이들의 현실:</h4>
-            <ul>
-                <li>고된 노동과 열악한 기숙사 생활</li>
-                <li>언어 장벽과 문화적 고립감</li>
-                <li>쉴 곳도, 마음 터놓을 곳도 없는 외로운 일상</li>
-            </ul>
-            <p>하지만 이들은 단순한 도움의 대상이 아닙니다. 본국으로 돌아가 복음을 전하고 공동체를 변화시킬 <strong>미래의 리더들</strong>입니다.</p>
-        </div>
+        <article class="card">
+          <h2>3) 검증과 윤리</h2>
+          <ul>
+            <li>중요 수치·근거는 원문 데이터로 재확인하기</li>
+            <li>개인정보·민감정보는 비식별 처리 후 활용하기</li>
+            <li>AI 활용 사실과 책임 주체를 투명하게 표시하기</li>
+          </ul>
+        </article>
+      </div>
 
-        <div class="section">
-            <h2>🏠 참빛힐링센터: 작은 공간, 큰 꿈</h2>
-            <div class="program-cards">
-                <div class="card">
-                    <span class="icon">🛌</span>
-                    <h4>쉼 - 영혼의 안식처</h4>
-                    <p>언제든 찾아와 편히 쉴 수 있는 따뜻한 공간과 전문 상담을 통한 마음의 치유</p>
-                </div>
-                <div class="card">
-                    <span class="icon">🤝</span>
-                    <h4>연결 - 새로운 공동체</h4>
-                    <p>실생활 중심 한국어 교육, 상호 문화 교류, 지역 사회와의 건강한 만남</p>
-                </div>
-                <div class="card">
-                    <span class="icon">🌍</span>
-                    <h4>글로컬 인재 양성</h4>
-                    <p>전문 기술 교육, 체계적인 제자화와 파송을 통해 본국 복음화를 위한 리더 양성</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="section">
-            <h2>💝 당신의 사랑이 만들어낼 변화</h2>
-            <div class="impact-grid">
-                <div class="impact-item">
-                    <h4>한 사람에게는</h4>
-                    <p>고된 노동에 지친 영혼이 쉼과 회복을 경험하고, 새로운 꿈과 희망을 품게 됩니다.</p>
-                </div>
-                <div class="impact-item">
-                    <h4>지역 사회에는</h4>
-                    <p>이주민과 지역민이 함께 어우러지는 아름다운 다문화 공동체가 형성됩니다.</p>
-                </div>
-                <div class="impact-item">
-                    <h4>세계에는</h4>
-                    <p>한국에서 훈련받은 이들이 본국으로 돌아가 복음의 씨앗을 뿌리는 선교사가 됩니다.</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="section">
-            <h2>🙏 함께 걸어갈 동역자를 찾습니다</h2>
-            <table>
-                <thead>
-                    <tr>
-                        <th>후원 유형</th>
-                        <th>금액</th>
-                        <th>기대 효과</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>비전 파트너</strong></td>
-                        <td>월 10만원+</td>
-                        <td>센터 전체 사역 지원</td>
-                    </tr>
-                    <tr>
-                        <td><strong>프로그램 파트너</strong></td>
-                        <td>월 3-5만원</td>
-                        <td>특정 프로그램 운영</td>
-                    </tr>
-                    <tr>
-                        <td><strong>물품/재능 파트너</strong></td>
-                        <td>현물/재능</td>
-                        <td>실질적 필요 충족</td>
-                    </tr>
-                </tbody>
-            </table>
-            
-            <div class="donation-info">
-                <h3>💌 마음을 전합니다</h3>
-                <p>한 사람의 이주민을 섬기는 작은 사랑이 그의 가족과 민족을 변화시키는 거대한 하나님 나라의 역사가 됩니다. 당신의 귀한 마음이 필요합니다. 이 거룩한 여정에 동역자로 함께해 주시겠습니까?</p>
-                
-                <h4>📞 후원 문의 및 참여</h4>
-                <p><strong>연락처:</strong> 010-8006-6786</p>
-                <div class="account-info">
-                    <strong>후원 계좌:</strong> 농협 301 0297 0971 61<br>(예금주: 대한예수교장로회참빛교회)
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <footer>
-        <p>"너희 중에 거류하는 타국인을 네 몸과 같이 사랑하라" (레위기 19:34)</p>
-        <p>지금 이 순간, 당신의 사랑을 기다리는 이웃들이 있습니다.</p>
-    </footer>
-
+      <p class="footer-note">
+        결국 경쟁력은 "AI를 쓰느냐"가 아니라, <strong>AI와 함께 더 나은 판단을 하느냐</strong>에서 결정됩니다.
+      </p>
+    </section>
+  </main>
 </body>
 </html>
-
